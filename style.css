@@ -1,0 +1,14 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+header {
+  background: black;
+  color: white;
+  padding: 15px;
+}
+
+.hero {
+  padding: 50px;
+}
